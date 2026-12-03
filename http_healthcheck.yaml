@@ -1,6 +1,4 @@
-git checkout main
-
-echo "Welcome to DevOps" > test.txt
+echo "Welcome to AWS DevOps" > test.txt
 
 git add test.txt
-git commit -m "Added test file"
+git commit -m "Updated test file in feature"
