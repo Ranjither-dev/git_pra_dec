@@ -1,6 +1,6 @@
 
 ---
-- name: naa summadha name change pannen
+
   hosts: all
   become: yes
 
