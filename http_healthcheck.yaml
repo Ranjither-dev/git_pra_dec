@@ -1,6 +1,6 @@
 
 ---
-- name: Install and configure HTTPD service
+- name: naa summadha name change pannen
   hosts: all
   become: yes
 
@@ -16,5 +16,4 @@
         name: httpd
         state: started
         enabled: yes
-        enabled: yes
-        enabled: yes
+        
