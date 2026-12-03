@@ -1,15 +1,15 @@
 
 ---
-- name: Install and configure apt service
+- name: Install and configure HTTPD service
   hosts: all
   become: yes
 
   tasks:
 
-    - name: Install apt package
+    - name: Install HTTPD package
       ansible.builtin.yum:
         name: httpd
-        state: notpresent
+        state: present
 
     - name: Start and enable HTTPD service
       ansible.builtin.service:
