@@ -1,18 +1,6 @@
-
----
-  hosts: all
-  become: yes
-
-  tasks:
-
-    - name: Install HTTPD package
-      ansible.builtin.yum:
-        name: httpd
-        state: present
-
-    - name: Start and enable HTTPD service
-      ansible.builtin.service:
-        name: httpd
-        state: started
-        enabled: yes
-        
+kjbfalkjlj
+flkrbbfljiuwnf lwbin
+jfjkwnfkjw
+mkwnvlkjawnfn
+ vnvkljwrnf
+ 
