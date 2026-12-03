@@ -1,6 +1,4 @@
-kjbfalkjlj
-flkrbbfljiuwnf lwbin
-jfjkwnfkjw
-mkwnvlkjawnfn
- vnvkljwrnf
- 
+echo "Welcome to AWS DevOps" > test.txt
+
+git add test.txt
+git commit -m "Updated test file in feature"
